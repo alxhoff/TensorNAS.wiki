@@ -3,6 +3,8 @@ Welcome to the TensorNAS wiki!
 
 # Installation
 
+## Prep
+
 See [this](https://www.tensorflow.org/install/source#gpu) article for Tensorflow + CUDA compatibility versions.
 
 To check Tensorflow version run
@@ -12,4 +14,10 @@ To check Tensorflow version run
 and to check CUDA version run
 
 `nvcc --version`
+
+## Arch Linux
+
+### Python Packages
+
+`yay python-pycuda python-tensorflow-cuda`
 
