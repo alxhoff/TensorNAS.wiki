@@ -23,7 +23,7 @@ and to check CUDA version run
 
 ### CUDA 11.0 + Tensorflow 2.4.0
 
-`yay cuda-11.0`
+`yay cudnn8-cuda11.0`
 
 `sudo pacman -Sy python-tensorflow`
 
