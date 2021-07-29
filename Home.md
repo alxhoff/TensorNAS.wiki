@@ -19,7 +19,7 @@ and to check CUDA version run
 
 ### Python Packages
 
-`yay python-pycuda python-tensorflow-cuda`
+`yay python-pycuda`
 
 ### CUDA 11.0 + Tensorflow 2.4.0
 
