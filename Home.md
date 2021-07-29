@@ -11,9 +11,13 @@ To check Tensorflow version run
 
 `python3.7 -c 'import tensorflow as tf; print(tf.__version__)'  # for Python 3.7`
 
-and to check CUDA version run
+to check CUDA version run
 
 `nvcc --version`
+
+and to check the cuDNN version run
+
+`sudo find /usr -type f -name "cudnn_version.h" -print0 | sudo xargs -0 grep CUDNN_MAJOR -A 2`
 
 ## Arch Linux
 
